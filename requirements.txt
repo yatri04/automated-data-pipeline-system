@@ -1,0 +1,6 @@
+pandas
+numpy
+sqlalchemy
+boto3
+python-dotenv
+psycopg2-binary
