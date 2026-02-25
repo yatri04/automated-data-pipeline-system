@@ -1,0 +1,11 @@
+transaction_id,date,amount,category,_source_file
+T001,2024-01-01,120.5,food,sample_transactions.csv
+T002,2024-01-01,8500.0,electronics,sample_transactions.csv
+T003,2024-01-02,450.0,travel,sample_transactions.csv
+T004,2024-01-02,999.0,shopping,sample_transactions.csv
+T005,2024-01-03,6500.0,hotels,sample_transactions.csv
+T006,2024-01-04,,entertainment,sample_transactions.csv
+T007,2024-01-05,320.0,food,sample_transactions.csv
+T008,2024-01-05,50.0,refund,sample_transactions.csv
+T009,2024-01-06,5400.0,travel,sample_transactions.csv
+T010,2024-01-07,200.0,food,sample_transactions.csv

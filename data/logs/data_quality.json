@@ -1,0 +1,30 @@
+{
+    "generated_at": "2026-02-25T23:40:38",
+    "dataset_shape": {
+        "rows": 10,
+        "columns": 6
+    },
+    "missing_values": {
+        "total_missing": 0,
+        "missing_per_col": {},
+        "status": "PASS"
+    },
+    "duplicates": {
+        "duplicate_row_count": 0,
+        "status": "PASS"
+    },
+    "invalid_dates": {
+        "checked_columns": [
+            "date"
+        ],
+        "invalid_dates_per_col": {},
+        "total_invalid_dates": 0,
+        "status": "PASS"
+    },
+    "negative_amounts": {
+        "amount_column": "amount",
+        "negative_amount_count": 0,
+        "status": "PASS"
+    },
+    "overall_status": "PASS"
+}

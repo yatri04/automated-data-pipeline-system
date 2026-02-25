@@ -1,0 +1,11 @@
+transaction_id,date,amount,category
+T001,2024-01-01,120.50,food
+T002,2024-01-01,8500.00,electronics
+T003,2024-01-02,450.00,travel
+T004,2024-01-02,999.00,shopping
+T005,2024-01-03,6500.00,hotels
+T006,2024-01-04,,entertainment
+T007,2024-01-05,320.00,food
+T008,2024-01-05,50.00,refund
+T009,2024-01-06,5400.00,travel
+T010,2024-01-07,200.00,food
